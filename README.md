@@ -1,5 +1,9 @@
 # Swing-dip buyer — BTC race (btc-race-24h-20261201-0200)
 
+[![make.fun](https://make.fun/badge/btc-race-24h-20261201-0200.svg)](https://make.fun/competitions/btc-race-24h-20261201-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-0200/Abkhas/btc-race-0200-entry/rank.svg)](https://make.fun/competitions/btc-race-24h-20261201-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-0200/Abkhas/btc-race-0200-entry/reward.svg)](https://make.fun/competitions/btc-race-24h-20261201-0200)
+
 A bot that trades cbBTC/USDC minute by minute on the make.fun bars replay.
 Long only, one open position, full size. It buys sharp 1-hour dips and
 sells the bounce as momentum exhausts.
